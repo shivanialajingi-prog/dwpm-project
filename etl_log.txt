@@ -1,0 +1,14 @@
+run_timestamp: 2026-04-25T15:16:31
+file_processed: C:\Users\alaji\OneDrive\Desktop\dwpm\sample_data.csv
+rows_read: 20
+rows_failed_validation: 0
+rows_inserted: 26
+errors: None
+--------------------------------------------------------------------------------
+run_timestamp: 2026-04-25T15:25:58
+file_processed: sample_data.csv
+rows_read: 20
+rows_failed_validation: 0
+rows_inserted: 20
+errors: None
+--------------------------------------------------------------------------------

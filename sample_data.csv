@@ -1,0 +1,21 @@
+student_id,student_name,gender,enrollment_year,class,batch,subject_code,subject_name,credits,subject_type,department_name,campus,faculty_name,exam_year,academic_year,semester,exam_type,exam_date,marks_obtained,max_marks,attendance_pct
+CSE2201,Aarav Sharma,Male,2022,B.Tech CSE,2022-2026,CSE201,Data Structures,4,core,CSE,Main Campus,School of Computing,2022,2022-23,Semester 1,MID-TERM,2022-10-20,78,100,88
+CSE2201,Aarav Sharma,Male,2022,B.Tech CSE,2022-2026,CSE202,Database Management Systems,4,core,CSE,Main Campus,School of Computing,2022,2022-23,Semester 1,END-TERM,2022-12-15,84,100,90
+CSE2202,Diya Verma,Female,2022,B.Tech CSE,2022-2026,CSE203,Operating Systems,4,core,CSE,Main Campus,School of Computing,2023,2022-23,Semester 2,MID-TERM,2023-03-20,69,100,86
+CSE2202,Diya Verma,Female,2022,B.Tech CSE,2022-2026,CSE205,Computer Networks,4,core,CSE,Main Campus,School of Computing,2023,2022-23,Semester 2,END-TERM,2023-05-25,73,100,89
+CSE2303,Rohan Reddy,Male,2023,B.Tech CSE,2023-2027,CSE201,Data Structures,4,core,CSE,Main Campus,School of Computing,2023,2023-24,Semester 3,MID-TERM,2023-10-18,91,100,94
+CSE2303,Rohan Reddy,Male,2023,B.Tech CSE,2023-2027,CSE204,Machine Learning Fundamentals,3,elective,CSE,Main Campus,School of Computing,2023,2023-24,Semester 3,END-TERM,2023-12-14,88,100,92
+CSE2404,Kavya Nair,Female,2024,B.Tech CSE,2024-2028,CSE203,Operating Systems,4,core,CSE,Main Campus,School of Computing,2024,2024-25,Semester 5,MID-TERM,2024-10-16,64,100,83
+CSE2404,Kavya Nair,Female,2024,B.Tech CSE,2024-2028,CSE205,Computer Networks,4,core,CSE,Main Campus,School of Computing,2024,2024-25,Semester 5,END-TERM,2024-12-12,71,100,85
+ECE2201,Vikram Patel,Male,2022,B.Tech ECE,2022-2026,ECE211,Circuit Analysis,4,core,ECE,North Campus,School of Electronics,2022,2022-23,Semester 1,MID-TERM,2022-10-20,76,100,87
+ECE2201,Vikram Patel,Male,2022,B.Tech ECE,2022-2026,ECE212,Digital Signal Processing,4,core,ECE,North Campus,School of Electronics,2022,2022-23,Semester 1,END-TERM,2022-12-15,82,100,89
+ECE2303,Sneha Gupta,Female,2023,B.Tech ECE,2023-2027,ECE213,Microcontrollers,3,core,ECE,North Campus,School of Electronics,2023,2023-24,Semester 3,MID-TERM,2023-10-18,67,100,81
+ECE2303,Sneha Gupta,Female,2023,B.Tech ECE,2023-2027,ECE215,Communication Systems,4,core,ECE,North Campus,School of Electronics,2023,2023-24,Semester 3,END-TERM,2023-12-14,74,100,84
+ECE2404,Aditya Kapoor,Male,2024,B.Tech ECE,2024-2028,ECE214,VLSI Design,3,elective,ECE,North Campus,School of Electronics,2024,2024-25,Semester 5,MID-TERM,2024-10-16,58,100,79
+ECE2404,Aditya Kapoor,Male,2024,B.Tech ECE,2024-2028,ECE211,Circuit Analysis,4,core,ECE,North Campus,School of Electronics,2024,2024-25,Semester 5,END-TERM,2024-12-12,62,100,82
+MECH2201,Arjun Iyer,Male,2022,B.Tech MECH,2022-2026,MEC221,Engineering Mechanics,4,core,MECH,South Campus,School of Mechanical Sciences,2022,2022-23,Semester 1,MID-TERM,2022-10-20,80,100,88
+MECH2201,Arjun Iyer,Male,2022,B.Tech MECH,2022-2026,MEC222,Thermodynamics,4,core,MECH,South Campus,School of Mechanical Sciences,2022,2022-23,Semester 1,END-TERM,2022-12-15,77,100,86
+MECH2303,Neha Menon,Female,2023,B.Tech MECH,2023-2027,MEC223,Fluid Mechanics,4,core,MECH,South Campus,School of Mechanical Sciences,2023,2023-24,Semester 3,MID-TERM,2023-10-18,55,100,78
+MECH2303,Neha Menon,Female,2023,B.Tech MECH,2023-2027,MEC224,CAD CAM,3,elective,MECH,South Campus,School of Mechanical Sciences,2023,2023-24,Semester 3,END-TERM,2023-12-14,61,100,80
+MECH2404,Yash Bose,Male,2024,B.Tech MECH,2024-2028,MEC225,Manufacturing Processes,4,core,MECH,South Campus,School of Mechanical Sciences,2024,2024-25,Semester 5,MID-TERM,2024-10-16,48,100,75
+MECH2404,Yash Bose,Male,2024,B.Tech MECH,2024-2028,MEC221,Engineering Mechanics,4,core,MECH,South Campus,School of Mechanical Sciences,2024,2024-25,Semester 5,END-TERM,2024-12-12,53,100,77
